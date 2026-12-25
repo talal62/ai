@@ -13,5 +13,6 @@
   "[json]": {
     "editor.defaultFormatter": "vscode.json-language-features"
   },
-  "ruff.lint.enable": false
+  "ruff.lint.enable": false,
+  "python-envs.defaultEnvManager": "ms-python.python:system"
 }
